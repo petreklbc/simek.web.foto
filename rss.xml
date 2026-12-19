@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Petr Šimek - osobní stránky a fotky</title>
+  <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+  <description>Tyto webové stránky přinášejí fotky ze zahraničí a z Jablonce nad Nisou. Nepodporuje násilí a neobsahuje fotky lidí.</description>
+
+  <item>
+    <title>Jablonec nad Nisou - zima 2026 (2)</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 23:30:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Jablonec nad Nisou - zima 2026" style="max-width:100%;" />
+      <p>Zimní fotografie z Jablonce nad Nisou (zima 2026).</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Jablonec nad Nisou - zima 2026 (1)</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 23:20:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Jablonec nad Nisou - zima 2026" style="max-width:100%;" />
+      <p>Zimní pohledy z Jablonce nad Nisou.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Zahraničí</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 23:10:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Zahraničí" style="max-width:100%;" />
+      <p>Fotografie ze zahraničí.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Kola - Jablonecká přehrada</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 23:00:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Kola - Jablonecká přehrada" style="max-width:100%;" />
+      <p>Fotografie u Jablonecké přehrady.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Jablonecká přehrada</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 22:50:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Jablonecká přehrada" style="max-width:100%;" />
+      <p>Pohled na Jabloneckou přehradu.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Květina 3</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 22:40:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Květina 3" style="max-width:100%;" />
+      <p>Detail květu.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Květina 2</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 22:30:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Květina 2" style="max-width:100%;" />
+      <p>Detail květu.</p>
+    ]]></description>
+  </item>
+
+  <item>
+    <title>Květina 1</title>
+    <link>https://petreklbc.github.io/simek.web.foto/pweb.html</link>
+    <guid>https://github.io</guid>
+    <pubDate>Sat, 19 Dec 2026 22:20:00 +0100</pubDate>
+    <enclosure url="https://github.io" length="0" type="image/png" />
+    <description><![CDATA[
+      <img src="https://github.io" alt="Květina 1" style="max-width:100%;" />
+      <p>Detail květu.</p>
+    ]]></description>
+  </item>
+
+</channel>
+</rss>
+
